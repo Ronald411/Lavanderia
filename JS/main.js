@@ -4,13 +4,13 @@
 
 // Horario: [abre, cierra] en minutos desde medianoche. 0 = domingo.
 const HORARIO = {
-  0: [9 * 60, 18 * 60],        // domingo 9:00 – 18:00
-  1: [8 * 60, 18 * 60 + 30],   // lunes a sábado 8:00 – 18:30
-  2: [8 * 60, 18 * 60 + 30],
-  3: [8 * 60, 18 * 60 + 30],
-  4: [8 * 60, 18 * 60 + 30],
-  5: [8 * 60, 18 * 60 + 30],
-  6: [8 * 60, 18 * 60 + 30]
+  0: [9 * 60, 18 * 60],   // domingo 9:00 – 18:00
+  1: [7 * 60 + 30, 19 * 60],   // lunes a viernes 7:30 – 19:00
+  2: [7 * 60 + 30, 19 * 60],
+  3: [7 * 60 + 30, 19 * 60],
+  4: [7 * 60 + 30, 19 * 60],
+  5: [7 * 60 + 30, 19 * 60],
+  6: [8 * 60, 19 * 60]    // sábado 8:00 – 19:00
 };
 
 // Hora actual en Guatemala, sin importar dónde esté el visitante
