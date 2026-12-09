@@ -123,7 +123,7 @@ h1 em, h2 em { color: var(--azul); }
 .f-planchado { background-image: url('../IMG/planchado.jpg'), linear-gradient(160deg, #9A7B5E, #C9AE8E 55%, #6B5340); }
 .f-domicilio { background-image: url('../IMG/carro2.jpg'), linear-gradient(160deg, #3E4A86, #7F88B4 55%, #2C3463); }
 .f-edredones { background-image: url('../IMG/edredones.jpg'), linear-gradient(160deg, #6E7A5E, #A9B193 55%, #4D5540); }
-.f-fachada { background-image: url('../IMG/Fachada.png'), linear-gradient(165deg, #D9A86C, #C0844D 50%, #8C5A35); }
+.f-fachada { background-image: url('../IMG/Fachada.jpg'), linear-gradient(165deg, #D9A86C, #C0844D 50%, #8C5A35); }
 
 /* ---------- Cinta ---------- */
 .cinta { margin-top: 96px; background: var(--azul); color: #fff; padding: 26px 0; overflow: hidden; transform: rotate(-1.2deg); width: 104%; margin-left: -2%; }
@@ -189,7 +189,7 @@ h1 em, h2 em { color: var(--azul); }
 
 /* ---------- Visítanos + mapa ---------- */
 .visita { display: flex; flex-wrap: wrap; gap: 20px; padding-top: 128px; padding-bottom: 96px; }
-.visita-foto { flex: 1.2 1 480px; min-width: 0; min-height: 520px; border-radius: 26px; position: relative; overflow: hidden; background-size: cover; background-position: 25% center; }
+.visita-foto { flex: 1.2 1 480px; min-width: 0; min-height: 520px; border-radius: 26px; position: relative; overflow: hidden; background-size: cover; background-position: 80% center; }
 .visita-foto .mano { position: absolute; left: 28px; bottom: 24px; font-size: 34px; color: #fff; transform: rotate(-3deg); text-shadow: 0 2px 10px rgba(0,0,0,.35); }
 .visita-info { flex: 1 1 380px; min-width: 0; background: var(--tinta); color: #fff; border-radius: 26px; padding: 40px; display: flex; flex-direction: column; gap: 26px; }
 .visita-info h2 { font-size: 52px; }
