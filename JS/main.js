@@ -18,10 +18,14 @@ function ahoraEnGuatemala() {
   return new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Guatemala' }));
 }
 
+// Hora como se dice en Guatemala: "7:30 de la mañana", "7 de la noche"
 function formatoHora(min) {
-  const h = Math.floor(min / 60);
-  const m = String(min % 60).padStart(2, '0');
-  return `${h}:${m}`;
+  const h24 = Math.floor(min / 60);
+  const m = min % 60;
+  const h = h24 % 12 || 12;
+  const hora = m ? `${h}:${String(m).padStart(2, '0')}` : `${h}`;
+  const parte = h24 < 12 ? 'de la mañana' : h24 < 19 ? 'de la tarde' : 'de la noche';
+  return `${hora} ${parte}`;
 }
 
 // ---------- Abierto / cerrado ----------
@@ -35,14 +39,14 @@ function formatoHora(min) {
   const [abre, cierra] = HORARIO[dia];
 
   if (min >= abre && min < cierra) {
-    estado.textContent = `Abierto ahora · cerramos a las ${formatoHora(cierra)}`;
+    estado.innerHTML = `<b>Estamos abiertos</b> — hoy hasta las ${formatoHora(cierra)}`;
     estado.classList.add('abierto');
   } else if (min < abre) {
-    estado.textContent = `Cerrado · abrimos hoy a las ${formatoHora(abre)}`;
+    estado.innerHTML = `<b>Todavía no abrimos</b> — hoy te esperamos desde las ${formatoHora(abre)}`;
     estado.classList.add('cerrado');
   } else {
     const manana = HORARIO[(dia + 1) % 7][0];
-    estado.textContent = `Cerrado · abrimos mañana a las ${formatoHora(manana)}`;
+    estado.innerHTML = `<b>Ya cerramos por hoy</b> — mañana abrimos a las ${formatoHora(manana)}`;
     estado.classList.add('cerrado');
   }
 
